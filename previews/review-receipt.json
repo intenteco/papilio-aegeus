@@ -1,0 +1,123 @@
+{
+  "projection": {
+    "active_harmonic_order": 12,
+    "bounds_max": [
+      0.048590000718832016,
+      0.03951000049710274,
+      0.02483999915421009
+    ],
+    "bounds_min": [
+      -0.048590000718832016,
+      0.0,
+      -0.017869999632239342
+    ],
+    "camera_aspect": 1.0,
+    "camera_distance": 0.15982799232006073,
+    "camera_fit_margin": 1.0800000429153442,
+    "camera_target": [
+      0.0,
+      0.01975500024855137,
+      0.0034849997609853745
+    ],
+    "colors": "canonical-SurfaceReading",
+    "field_representation": "QuantizedMesh",
+    "holo_segment_count": 26,
+    "lighting": {
+      "ambient_intensity": 0.44999998807907104,
+      "clear_color": [
+        0.3400000035762787,
+        0.3400000035762787,
+        0.3400000035762787,
+        1.0
+      ],
+      "direct_intensity": 1.7999999523162842,
+      "environment_additive_fallback_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sun_direction": [
+        0.40824830532073975,
+        0.8164966106414795,
+        0.40824830532073975
+      ]
+    },
+    "materials": "canonical-MAT1",
+    "normals": "authored",
+    "requested_camera_distance": 0.15982799232006073,
+    "screen_space_ao_available": true,
+    "screen_space_ao_radius_m": 0.05000000074505806,
+    "screen_space_ao_samples": 12,
+    "screen_space_ao_strength": 0.75,
+    "shadows_available": true,
+    "tangents": "absent-renderer-derived",
+    "texture_coordinates": "absent",
+    "triangle_count": 7272,
+    "vertex_count": 3692,
+    "vertical_tan_half_fov": 0.4142135679721832
+  },
+  "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
+  "schema": "synth.native-10d-preview/v1",
+  "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
+  "source": {
+    "bytes": 121664,
+    "path": "\\\\?\\C:\\github\\eco-intent\\papilio-aegeus\\dist\\papilio-aegeus.10d",
+    "sha256": "70fd1a60f6499ef7decd3bad7afa588d1fda05a9105b82e127076554c6322abc"
+  },
+  "textures": {
+    "status": "no HMC supplied; renderer fallback textures may be used"
+  },
+  "views": [
+    {
+      "bytes": 139116,
+      "camera_distance_applied": 0.15982799232006073,
+      "camera_distance_requested": 0.15982799232006073,
+      "camera_pitch": 0.2800000011920929,
+      "camera_target": [
+        0.0,
+        0.01975500024855137,
+        0.0034849997609853745
+      ],
+      "camera_yaw": 0.7200000286102295,
+      "file": "three-quarter-view-assumed.png",
+      "height": 2048,
+      "sha256": "1f0b743968954b51425bd4c6238165dee3e9c80522baffa37eb2340f02a9a992",
+      "width": 2048
+    },
+    {
+      "bytes": 114415,
+      "camera_distance_applied": 0.15982799232006073,
+      "camera_distance_requested": 0.15982799232006073,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.0,
+        0.01975500024855137,
+        0.0034849997609853745
+      ],
+      "camera_yaw": 1.5707963705062866,
+      "file": "side-view-assumed.png",
+      "height": 2048,
+      "sha256": "4fb692e9a017ab9249c3495416f2cd7974854d8bed82fb648ad3f889c04364e4",
+      "width": 2048
+    },
+    {
+      "bytes": 137055,
+      "camera_distance_applied": 0.15982799232006073,
+      "camera_distance_requested": 0.15982799232006073,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.0,
+        0.01975500024855137,
+        0.0034849997609853745
+      ],
+      "camera_yaw": 0.0,
+      "file": "front-view-assumed.png",
+      "height": 2048,
+      "sha256": "aa0b562c056b0d53756e33f91f2b83b081c447c446e0003992526302214375b3",
+      "width": 2048
+    }
+  ],
+  "work_packet": "TW-16",
+  "slug": "papilio-aegeus",
+  "inspected_by_generator": false
+}
