@@ -1,7 +1,13 @@
-@prefix bio: <https://ecopunk.org/ontology/biosphere#> .
-@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix q42: <https://ns.civics.au/schema/q42#> .
+@prefix taxon: <https://ns.civics.au/entity/taxa/> .
 
-<https://ecopunk.org/entity/taxa/papilio-aegeus> a bio:HexapodInsect ;
-    rdfs:label "Orchard Swallowtail" ;
-    bio:primaryGeometry "dist/papilio-aegeus-pbr.10d" ;
-    bio:actuation "source/actuation.vibe" .
+taxon:papilio-aegeus-package
+    a dcat:Dataset, q42:PackageIndex ;
+    dct:title "Papilio aegeus Donovan Package Index"@en ;
+    dct:subject taxon:papilio-aegeus ;
+    q42:bundlePath "dist/papilio-aegeus.hmc" ;
+    q42:primaryContainer "dist/papilio-aegeus-pbr.10d" ;
+    q42:impostorAtlas "dist/papilio-aegeus.impo" ;
+    q42:humanReviewStatus "PENDING_HUMAN_REVIEW" .

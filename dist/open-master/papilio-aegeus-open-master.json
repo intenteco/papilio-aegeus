@@ -1,0 +1,274 @@
+{
+  "schema": "webizen.open-master/v1",
+  "taxon_iri": "https://ns.civics.au/entity/taxa/papilio-aegeus",
+  "scientific_name": "Papilio aegeus Donovan",
+  "guild": "insect",
+  "source_note": "existing plinth-free 3D mesh upgraded with synthesized 1024x1024 PBR albedo/normal/ORM (pending hero sculpting)",
+  "human_review_status": "PENDING_HUMAN_REVIEW",
+  "art_approval": "PENDING_HUMAN_REVIEW",
+  "mesh": {
+    "vertices": 3692,
+    "triangles": 7272,
+    "min_y_m": 0.0,
+    "extents_m": [
+      0.0972,
+      0.0395,
+      0.0427
+    ]
+  },
+  "skeletal_ibms": [
+    {
+      "name": "thorax",
+      "index": 0,
+      "parent": null,
+      "position_m": [
+        0.0,
+        0.026,
+        0.00348
+      ],
+      "inverse_bind_matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -0.0,
+        -0.026,
+        -0.00348,
+        1.0
+      ]
+    },
+    {
+      "name": "head",
+      "index": 1,
+      "parent": 0,
+      "position_m": [
+        0.0,
+        0.029,
+        0.01848
+      ],
+      "inverse_bind_matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -0.0,
+        -0.029,
+        -0.01848,
+        1.0
+      ]
+    },
+    {
+      "name": "abdomen",
+      "index": 2,
+      "parent": 0,
+      "position_m": [
+        0.0,
+        0.023,
+        -0.01252
+      ],
+      "inverse_bind_matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -0.0,
+        -0.023,
+        0.01252,
+        1.0
+      ]
+    },
+    {
+      "name": "wing_fl",
+      "index": 3,
+      "parent": 0,
+      "position_m": [
+        0.02915,
+        0.031,
+        0.00748
+      ],
+      "inverse_bind_matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -0.02915,
+        -0.031,
+        -0.00748,
+        1.0
+      ]
+    },
+    {
+      "name": "wing_fr",
+      "index": 4,
+      "parent": 0,
+      "position_m": [
+        -0.02915,
+        0.031,
+        0.00748
+      ],
+      "inverse_bind_matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.02915,
+        -0.031,
+        -0.00748,
+        1.0
+      ]
+    },
+    {
+      "name": "wing_hl",
+      "index": 5,
+      "parent": 0,
+      "position_m": [
+        0.02332,
+        0.029,
+        0.00048
+      ],
+      "inverse_bind_matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -0.02332,
+        -0.029,
+        -0.00048,
+        1.0
+      ]
+    },
+    {
+      "name": "wing_hr",
+      "index": 6,
+      "parent": 0,
+      "position_m": [
+        -0.02332,
+        0.029,
+        0.00048
+      ],
+      "inverse_bind_matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.02332,
+        -0.029,
+        -0.00048,
+        1.0
+      ]
+    },
+    {
+      "name": "leg_l",
+      "index": 7,
+      "parent": 0,
+      "position_m": [
+        0.02138,
+        0.007,
+        0.00648
+      ],
+      "inverse_bind_matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -0.02138,
+        -0.007,
+        -0.00648,
+        1.0
+      ]
+    },
+    {
+      "name": "leg_r",
+      "index": 8,
+      "parent": 0,
+      "position_m": [
+        -0.02138,
+        0.007,
+        0.00648
+      ],
+      "inverse_bind_matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.02138,
+        -0.007,
+        -0.00648,
+        1.0
+      ]
+    }
+  ],
+  "primary_10d_sha256": "d4f5193f35a80ffd210ac68b3ddc6f74058beb45d746e84b739795f5a7fd0faa"
+}

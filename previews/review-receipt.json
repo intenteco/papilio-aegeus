@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 121664,
-    "path": "\\\\?\\C:\\github\\eco-intent\\papilio-aegeus\\dist\\papilio-aegeus.10d",
+    "path": "\\/?/<workspace>/eco-intent/papilio-aegeus/dist/papilio-aegeus.10d",
     "sha256": "70fd1a60f6499ef7decd3bad7afa588d1fda05a9105b82e127076554c6322abc"
   },
   "textures": {
