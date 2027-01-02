@@ -42,7 +42,7 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "authored",
     "requested_camera_distance": 0.15982799232006073,
     "screen_space_ao_available": true,
@@ -60,19 +60,21 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 135232,
-    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\papilio-aegeus\\subd\\export\\papilio-aegeus-pbr.10d",
-    "sha256": "c651402e51e62a7942fdb921e4b2426bf6e8724ba6f5a95e270c6de94aafd5af"
+    "bytes": 138368,
+    "path": "\\\\?\\C:\\github\\eco-intent\\papilio-aegeus\\dist\\papilio-aegeus-pbr.10d",
+    "sha256": "1782ebb1241b1064ba2dc1238ce89f358444e8d4e11aa046abdc2378e7196b69"
   },
   "textures": {
-    "auto_discovered": false,
+    "asset_key": "outputs/papilio-aegeus-pbr.10d",
+    "auto_discovered": true,
+    "hmc_path": "\\\\?\\C:\\github\\eco-intent\\papilio-aegeus\\dist\\papilio-aegeus.hmc",
+    "hmc_sha256": "bc10cd38d970e2220dcdef837b8945b46c70e098b31bafd0ddef41aaacab8992",
     "requested": 0,
-    "resident": 0,
-    "status": "no external MAT4 textures referenced"
+    "resident": 0
   },
   "views": [
     {
-      "bytes": 4777660,
+      "bytes": 683860,
       "camera_distance_applied": 0.15982799232006073,
       "camera_distance_requested": 0.15982799232006073,
       "camera_pitch": 0.2800000011920929,
@@ -83,12 +85,12 @@
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "4ce81c298de8c2d43758c53065b26312beea6336f5c338c0b54551e1a61c46bc",
-      "width": 2048
+      "height": 768,
+      "sha256": "7b4c7847bb4ea2951bcc2524732de9da9021321c021d5ab54706cd19d60933e6",
+      "width": 768
     },
     {
-      "bytes": 4744025,
+      "bytes": 673593,
       "camera_distance_applied": 0.15982799232006073,
       "camera_distance_requested": 0.15982799232006073,
       "camera_pitch": 0.11999999731779099,
@@ -99,12 +101,12 @@
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "936aa87e5cba65bb11d75a1fe546730539c70b3b8e94d1ddceefd03fe7c375a5",
-      "width": 2048
+      "height": 768,
+      "sha256": "1fcc2dad500cb97b1ed27df73c6b28483ddd3a6c8bbd1b99bfde63f70baa6205",
+      "width": 768
     },
     {
-      "bytes": 4762100,
+      "bytes": 678939,
       "camera_distance_applied": 0.15982799232006073,
       "camera_distance_requested": 0.15982799232006073,
       "camera_pitch": 0.11999999731779099,
@@ -115,9 +117,9 @@
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "d63df8a5b7a5f85404a7961c9b060cfd448fe2934eb260927891853937d07283",
-      "width": 2048
+      "height": 768,
+      "sha256": "cac452c421cea0f59f0cafa541f94f0dab5ed954c069caaea883de4b97687880",
+      "width": 768
     }
   ]
 }
